@@ -1,4 +1,4 @@
-The figures in this wiki and in the [README](https://github.com/mapbiomas/platform-analysis#readme) are generated, not drawn, by [`docs/figures/build_figures.py`](https://github.com/mapbiomas/platform-analysis/blob/main/docs/figures/build_figures.py). It runs the scripts in `codes/` unchanged on four example pixels, so the values shown are the layers the scripts produce.
+The figures in this wiki are generated, not drawn, by [`docs/figures/build_figures.py`](https://github.com/mapbiomas/platform-analysis/blob/main/docs/figures/build_figures.py). It runs the scripts in `codes/` unchanged on four example pixels, so the values shown are the layers the scripts produce.
 
 ### How it works
 
@@ -19,4 +19,4 @@ python docs/figures/build_figures.py analysis_1_age   # one figure
 
 1. Add the script to `codes/` as `analysis_N_<name>.js`.
 2. Add its entry to `ANALYSES` in `build_figures.py` (the build fails while a script has no entry) and run the build.
-3. Add its section to the README and its page to this wiki, with the new figure.
+3. Add its page to this wiki, with the new figure, and its row to the table in the README.
