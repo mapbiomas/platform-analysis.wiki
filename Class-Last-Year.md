@@ -1,6 +1,6 @@
 Script: [`codes/analysis_7_last_year.js`](https://github.com/mapbiomas/platform-analysis/blob/main/codes/analysis_7_last_year.js). The calculation is in the function `getClassLastYear`.
 
-*Description:* Returns the most recent year in which the pixel was classified as the `targetClass`. Its counterpart is [Class First Year](Class-First-Year), the earliest year.
+*Description:* Returns the most recent year in which the pixel was classified as the `targetClass`. Its counterpart is [Class First Year](Class-First-Year), the earliest year. [Time Since Last Occurrence](Time-Since-Last-Occurrence) expresses it as years elapsed until 2024.
 
 *What it shows:* It maps the temporal footprint of a class: where a class is no longer present, it tells when it was last seen. In the example, pixel C left pasture in 2010 and pixel D in 2018; pixel A is still pasture, so its value is the last year of the series, 2024.
 
@@ -38,6 +38,6 @@ Copy the whole script into the [Google Earth Engine Code Editor](https://code.ea
 
 ---
 
-← [6. Class First Year](Class-First-Year) · [Home](Home) · [8. Accumulated Class](Accumulated-Class) →
+← [6. Class First Year](Class-First-Year) · [Home](Home) · [8. Time Since Last Occurrence](Time-Since-Last-Occurrence) →
 
 <!-- /nav -->
