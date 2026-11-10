@@ -1,6 +1,6 @@
 The JavaScript scripts provided in this repository are specifically designed for use within the Google Earth Engine (GEE) Code Editor. To utilize these tools, simply copy the code from the desired .js file and paste it directly into the GEE web interface. These scripts leverage the MapBiomas API and Earth Engine's distributed computing power to perform advanced temporal analysis of Land Use and Land Cover (LULC) dynamics, allowing for seamless replication of the environmental metrics described in this documentation.
 
-All scripts read the MapBiomas Brazil Collection 10.1 coverage asset, where each pixel holds one land cover class per year in bands `classification_1985` to `classification_2024`. Analysis 8 compares two years; all the others reduce that 40-year series to a single value per pixel. The class of interest is set by `targetClass` at the top of each script (15, Pasture, by default). Pixels whose result is zero are masked with `selfMask()` and appear transparent on the map.
+All scripts read the MapBiomas Brazil Collection 10.1 coverage asset, where each pixel holds one land cover class per year in bands `classification_1985` to `classification_2024`. Analysis 9 compares two years; all the others reduce that 40-year series to a single value per pixel. The class of interest is set by `targetClass` at the top of each script (15, Pasture, by default). Pixels whose result is zero are masked with `selfMask()` and appear transparent on the map.
 
 The figure of each analysis runs its script on the same four example pixels:
 
@@ -16,10 +16,10 @@ The figure of each analysis runs its script on the same four example pixels:
 3. [Number of Distinct Classes](Number-of-Distinct-Classes)
 4. [Number of Changes](Number-of-Changes)
 5. [Stable Classes](Stable-Classes)
-6. [Class Last Year](Class-Last-Year)
-7. [Accumulated Class](Accumulated-Class)
-8. [Transitions](Transitions)
-9. [Class First Year](Class-First-Year)
+6. [Class First Year](Class-First-Year)
+7. [Class Last Year](Class-Last-Year)
+8. [Accumulated Class](Accumulated-Class)
+9. [Transitions](Transitions)
 
 ## How to run a script
 

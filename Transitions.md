@@ -1,4 +1,4 @@
-Script: [`codes/analysis_8_transitions.js`](https://github.com/mapbiomas/platform-analysis/blob/main/codes/analysis_8_transitions.js).
+Script: [`codes/analysis_9_transitions.js`](https://github.com/mapbiomas/platform-analysis/blob/main/codes/analysis_9_transitions.js).
 
 *Description:* Combines the class of 2008 and the class of 2024 in a single code by map algebra, `class_2008 × 100 + class_2024`: the first digits are the 2008 class and the last two the 2024 class. Each map layer then selects the codes of one transition of interest; other codes are transparent. Only the two years are compared: what happens in between does not change the code.
 
@@ -9,8 +9,8 @@ Script: [`codes/analysis_8_transitions.js`](https://github.com/mapbiomas/platfor
 Pixels A (1515) and B (303) match neither transition and do not appear in either layer.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mapbiomas/platform-analysis/main/docs/figures/analysis_8_transitions-dark.png">
-  <img alt="Transition codes on the four example pixels: A 1515, B 303, C 1503 in the pasture or mosaic to forest layer, D 339 in the forest to soy layer" src="https://raw.githubusercontent.com/mapbiomas/platform-analysis/main/docs/figures/analysis_8_transitions-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mapbiomas/platform-analysis/main/docs/figures/analysis_9_transitions-dark.png">
+  <img alt="Transition codes on the four example pixels: A 1515, B 303, C 1503 in the pasture or mosaic to forest layer, D 339 in the forest to soy layer" src="https://raw.githubusercontent.com/mapbiomas/platform-analysis/main/docs/figures/analysis_9_transitions-light.png">
 </picture>
 
 ## Parameters

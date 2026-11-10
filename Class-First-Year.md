@@ -1,12 +1,12 @@
-Script: [`codes/analysis_9_first_year.js`](https://github.com/mapbiomas/platform-analysis/blob/main/codes/analysis_9_first_year.js). The calculation is in the function `getClassFirstYear`.
+Script: [`codes/analysis_6_first_year.js`](https://github.com/mapbiomas/platform-analysis/blob/main/codes/analysis_6_first_year.js). The calculation is in the function `getClassFirstYear`.
 
 *Description:* Returns the earliest year in which the pixel was classified as the `targetClass`. It follows [Class Last Year](Class-Last-Year) with the minimum instead of the maximum; the years outside the class are masked before the minimum, otherwise their value 0 would always win.
 
 *What it shows:* When a class first appeared in each location, for example the year of the conversion to pasture. Together with the last year, it frames the period in which the class was present. In the example, pixel C entered pasture in 1991 and left it in 2010; pixel D entered only in 2017; pixel A has been pasture since 1993, with breaks in between.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mapbiomas/platform-analysis/main/docs/figures/analysis_9_first_year-dark.png">
-  <img alt="Class first year on the four example pixels: A 1993, B masked, C 1991, D 2017" src="https://raw.githubusercontent.com/mapbiomas/platform-analysis/main/docs/figures/analysis_9_first_year-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mapbiomas/platform-analysis/main/docs/figures/analysis_6_first_year-dark.png">
+  <img alt="Class first year on the four example pixels: A 1993, B masked, C 1991, D 2017" src="https://raw.githubusercontent.com/mapbiomas/platform-analysis/main/docs/figures/analysis_6_first_year-light.png">
 </picture>
 
 ## Parameters

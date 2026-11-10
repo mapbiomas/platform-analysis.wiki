@@ -1,12 +1,12 @@
-Script: [`codes/analysis_6_last_year.js`](https://github.com/mapbiomas/platform-analysis/blob/main/codes/analysis_6_last_year.js). The calculation is in the function `getClassLastYear`.
+Script: [`codes/analysis_7_last_year.js`](https://github.com/mapbiomas/platform-analysis/blob/main/codes/analysis_7_last_year.js). The calculation is in the function `getClassLastYear`.
 
-*Description:* Returns the most recent year in which the pixel was classified as the `targetClass`.
+*Description:* Returns the most recent year in which the pixel was classified as the `targetClass`. Its counterpart is [Class First Year](Class-First-Year), the earliest year.
 
 *What it shows:* It maps the temporal footprint of a class: where a class is no longer present, it tells when it was last seen. In the example, pixel C left pasture in 2010 and pixel D in 2018; pixel A is still pasture, so its value is the last year of the series, 2024.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mapbiomas/platform-analysis/main/docs/figures/analysis_6_last_year-dark.png">
-  <img alt="Class last year on the four example pixels: A 2024, B masked, C 2010, D 2018" src="https://raw.githubusercontent.com/mapbiomas/platform-analysis/main/docs/figures/analysis_6_last_year-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mapbiomas/platform-analysis/main/docs/figures/analysis_7_last_year-dark.png">
+  <img alt="Class last year on the four example pixels: A 2024, B masked, C 2010, D 2018" src="https://raw.githubusercontent.com/mapbiomas/platform-analysis/main/docs/figures/analysis_7_last_year-light.png">
 </picture>
 
 ## Parameters
