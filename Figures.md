@@ -19,4 +19,5 @@ python docs/figures/build_figures.py analysis_1_age   # one figure
 
 1. Add the script to `codes/` as `analysis_N_<name>.js`.
 2. Add its entry to `ANALYSES` in `build_figures.py` (the build fails while a script has no entry) and run the build.
-3. Add its page to this wiki, with the new figure, and its row to the table in the README.
+3. Add its page to this wiki, with the new figure, its row to the table in the README and its item to the [Home](Home) list and the sidebar.
+4. Run [`docs/wiki/update_nav.py`](https://github.com/mapbiomas/platform-analysis/blob/main/docs/wiki/update_nav.py) on a clone of the wiki: it rewrites the previous/next links at the end of every analysis page, in the order of the README table.

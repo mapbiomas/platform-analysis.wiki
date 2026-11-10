@@ -32,3 +32,11 @@ Pixels with no result are masked and appear transparent.
 ## How to run
 
 Copy the whole script into the [Google Earth Engine Code Editor](https://code.earthengine.google.com/), adjust the parameters and click **Run**. See [Home](Home) for the example pixels used in the figure.
+
+<!-- nav -->
+
+---
+
+← [2. Class Frequency](Class-Frequency) · [Home](Home) · [4. Number of Changes](Number-of-Changes) →
+
+<!-- /nav -->

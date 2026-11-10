@@ -33,3 +33,11 @@ Pixels never in the class are masked and appear transparent.
 ## How to run
 
 Copy the whole script into the [Google Earth Engine Code Editor](https://code.earthengine.google.com/), adjust the parameters and click **Run**. See [Home](Home) for the example pixels used in the figure.
+
+<!-- nav -->
+
+---
+
+← [5. Stable Classes](Stable-Classes) · [Home](Home) · [7. Class Last Year](Class-Last-Year) →
+
+<!-- /nav -->
